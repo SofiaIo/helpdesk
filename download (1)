@@ -1,5 +1,9 @@
-PREFIX=sofia_iovashvili
-DB_PASSWORD=changeme
-SECRET_KEY=changeme
-APP_PORT=8080
-DB_PORT=5433
+.env
+.git
+__pycache__
+.pytest_cache
+.venv
+results
+
+load/results
+dz2_results.zip
