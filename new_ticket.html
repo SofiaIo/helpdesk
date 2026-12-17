@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Новая заявка{% endblock %}
+{% block content %}
+<h1>Новая заявка</h1>
+{% if error %}<p class="error">{{ error }}</p>{% endif %}
+<form method="post" action="/tickets/new">
+  <p><label>Тема<br><input name="title" maxlength="200" size="60" required></label></p>
+  <p><label>Категория<br>
+    <select name="category_id">
+      {% for c in categories %}<option value="{{ c.id }}">{{ c.name }}</option>{% endfor %}
+    </select></label></p>
+  <p><label>Описание<br><textarea name="body" rows="6" required></textarea></label></p>
+  <button type="submit">Создать</button>
+</form>
+{% endblock %}

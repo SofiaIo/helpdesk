@@ -1,0 +1,38 @@
+name: ${PREFIX}
+
+services:
+  db:
+    image: postgres:16.4
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${PREFIX}
+      PGUSER: app
+      PGDATABASE: ${PREFIX}
+    ports:
+      - "${DB_PORT}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./scripts:/scripts:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U app -d ${PREFIX}"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  app:
+    build: .
+    environment:
+      PREFIX: ${PREFIX}
+      DATABASE_URL: postgresql+psycopg://app:${DB_PASSWORD}@db:5432/${PREFIX}
+      SECRET_KEY: ${SECRET_KEY}
+    ports:
+      - "${APP_PORT}:8000"
+    volumes:
+      - .:/app
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:

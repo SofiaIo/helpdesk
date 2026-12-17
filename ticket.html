@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Заявка {{ ticket.id }}{% endblock %}
+{% block content %}
+<h1>Заявка № {{ ticket.id }}. {{ ticket.title }}</h1>
+<table>
+  <tr><th>Статус</th><td>{{ status_labels[ticket.status] }}</td></tr>
+  <tr><th>Категория</th><td>{{ ticket.category.name }} (норматив реакции {{ ticket.category.reaction_norm_minutes }} мин)</td></tr>
+  <tr><th>Автор</th><td>{{ ticket.author.full_name }}</td></tr>
+  <tr><th>Создана</th><td>{{ ticket.created_at[:16].replace("T", " ") }}</td></tr>
+  {% if ticket.closed_at %}<tr><th>Закрыта</th><td>{{ ticket.closed_at[:16].replace("T", " ") }}</td></tr>{% endif %}
+  <tr><th>Срок реакции</th><td>{% if ticket.reaction_minutes is not none %}{{ ticket.reaction_minutes }} мин{% else %}ответа ещё нет{% endif %}</td></tr>
+  <tr><th>Норматив</th><td>{% if ticket.norm_violated %}<span class="violated">нарушен</span>{% else %}соблюдён{% endif %}</td></tr>
+</table>
+<p>{{ ticket.body }}</p>
+
+{% if user.is_staff and transitions %}
+<form method="post" action="/tickets/{{ ticket.id }}/status">
+  Перевести в статус:
+  {% for s in transitions %}
+  <button type="submit" name="status" value="{{ s }}">{{ status_labels[s] }}</button>
+  {% endfor %}
+</form>
+{% endif %}
+
+<h2>Комментарии ({{ ticket.comments|length }})</h2>
+{% for c in ticket.comments %}
+<div class="comment {% if c.author.is_staff %}staff{% endif %}">
+  <div class="meta">{{ c.author.full_name }}{% if c.author.is_staff %} (сотрудник){% endif %}, {{ c.created_at[:16].replace("T", " ") }}</div>
+  <div>{{ c.body }}</div>
+</div>
+{% else %}
+<p>Комментариев нет.</p>
+{% endfor %}
+
+{% if ticket.status != "closed" %}
+<form method="post" action="/tickets/{{ ticket.id }}/comments">
+  <p><textarea name="body" rows="4" required></textarea></p>
+  <button type="submit">Добавить комментарий</button>
+</form>
+{% endif %}
+{% endblock %}

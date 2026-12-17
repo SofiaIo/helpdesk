@@ -1,0 +1,331 @@
+operation,repeat,ms,server_ms,db_ms,queries
+GET /api/me,1,5.283,3.190,0.650,1
+GET /api/me,2,5.387,3.320,0.670,1
+GET /api/me,3,5.862,3.600,0.750,1
+GET /api/me,4,5.847,3.650,0.680,1
+GET /api/me,5,5.862,3.750,0.810,1
+GET /api/me,6,5.478,3.410,0.770,1
+GET /api/me,7,8.288,4.890,0.900,1
+GET /api/me,8,5.344,3.210,0.770,1
+GET /api/me,9,4.554,2.790,0.580,1
+GET /api/me,10,6.097,3.330,0.550,1
+GET /api/me,11,4.996,3.140,0.750,1
+GET /api/me,12,4.672,2.890,0.560,1
+GET /api/me,13,5.001,3.050,0.550,1
+GET /api/me,14,5.123,3.190,0.680,1
+GET /api/me,15,4.585,2.760,0.570,1
+GET /api/me,16,4.590,2.780,0.680,1
+GET /api/me,17,4.881,3.040,0.630,1
+GET /api/me,18,4.755,2.640,0.570,1
+GET /api/me,19,4.447,2.630,0.550,1
+GET /api/me,20,4.559,2.770,0.610,1
+GET /api/me,21,4.537,2.710,0.540,1
+GET /api/me,22,4.447,2.720,0.620,1
+GET /api/me,23,4.701,2.880,0.540,1
+GET /api/me,24,4.598,2.850,0.580,1
+GET /api/me,25,4.803,2.860,0.600,1
+GET /api/me,26,4.720,2.870,0.630,1
+GET /api/me,27,4.985,3.060,0.620,1
+GET /api/me,28,4.746,2.870,0.550,1
+GET /api/me,29,4.557,2.800,0.580,1
+GET /api/me,30,5.251,3.280,0.710,1
+GET /api/categories,1,8.344,5.810,1.560,2
+GET /api/categories,2,7.110,4.630,1.180,2
+GET /api/categories,3,6.434,4.330,1.150,2
+GET /api/categories,4,6.500,4.390,1.130,2
+GET /api/categories,5,5.485,3.550,0.830,2
+GET /api/categories,6,6.334,4.540,1.020,2
+GET /api/categories,7,5.493,3.670,1.030,2
+GET /api/categories,8,5.492,3.500,0.870,2
+GET /api/categories,9,5.725,3.990,1.100,2
+GET /api/categories,10,5.363,3.590,0.870,2
+GET /api/categories,11,5.297,3.520,0.860,2
+GET /api/categories,12,5.959,4.080,1.100,2
+GET /api/categories,13,5.942,3.890,0.940,2
+GET /api/categories,14,6.423,4.350,1.230,2
+GET /api/categories,15,7.114,4.760,1.340,2
+GET /api/categories,16,6.772,4.560,1.100,2
+GET /api/categories,17,8.037,5.310,1.140,2
+GET /api/categories,18,7.896,5.490,1.360,2
+GET /api/categories,19,7.591,5.460,1.550,2
+GET /api/categories,20,5.816,3.840,0.950,2
+GET /api/categories,21,6.643,4.570,0.980,2
+GET /api/categories,22,6.821,4.560,1.180,2
+GET /api/categories,23,6.486,4.560,1.100,2
+GET /api/categories,24,7.593,4.650,1.220,2
+GET /api/categories,25,6.232,4.080,1.040,2
+GET /api/categories,26,8.759,4.330,1.310,2
+GET /api/categories,27,6.505,4.350,1.140,2
+GET /api/categories,28,5.655,3.730,0.990,2
+GET /api/categories,29,5.418,3.630,0.820,2
+GET /api/categories,30,5.314,3.470,0.860,2
+GET /api/tickets (стр. 1),1,289.479,287.400,248.990,52
+GET /api/tickets (стр. 1),2,255.241,253.310,221.830,52
+GET /api/tickets (стр. 1),3,253.473,251.400,220.420,52
+GET /api/tickets (стр. 1),4,254.440,252.370,220.660,52
+GET /api/tickets (стр. 1),5,256.803,254.710,222.990,52
+GET /api/tickets (стр. 1),6,259.364,257.310,225.660,52
+GET /api/tickets (стр. 1),7,263.394,261.480,228.030,52
+GET /api/tickets (стр. 1),8,251.858,249.980,218.180,52
+GET /api/tickets (стр. 1),9,250.898,249.020,217.900,52
+GET /api/tickets (стр. 1),10,252.256,250.390,218.730,52
+GET /api/tickets (стр. 1),11,255.773,253.620,221.590,52
+GET /api/tickets (стр. 1),12,261.702,259.690,227.120,52
+GET /api/tickets (стр. 1),13,250.188,248.290,216.440,52
+GET /api/tickets (стр. 1),14,249.953,248.110,216.040,52
+GET /api/tickets (стр. 1),15,267.207,265.270,232.270,52
+GET /api/tickets (стр. 1),16,251.497,249.480,218.460,52
+GET /api/tickets (стр. 1),17,251.338,249.440,217.500,52
+GET /api/tickets (стр. 1),18,262.002,258.890,226.020,52
+GET /api/tickets (стр. 1),19,255.712,253.690,220.960,52
+GET /api/tickets (стр. 1),20,268.362,266.220,226.820,52
+GET /api/tickets (стр. 1),21,274.269,272.280,238.630,52
+GET /api/tickets (стр. 1),22,261.098,259.050,226.530,52
+GET /api/tickets (стр. 1),23,267.385,265.470,231.800,52
+GET /api/tickets (стр. 1),24,259.708,257.860,225.530,52
+GET /api/tickets (стр. 1),25,252.452,250.460,218.320,52
+GET /api/tickets (стр. 1),26,252.542,250.680,218.730,52
+GET /api/tickets (стр. 1),27,256.422,254.450,222.360,52
+GET /api/tickets (стр. 1),28,252.810,250.920,218.910,52
+GET /api/tickets (стр. 1),29,256.244,254.360,221.760,52
+GET /api/tickets (стр. 1),30,259.979,257.890,225.570,52
+GET /api/tickets (фильтр),1,252.119,250.080,221.840,44
+GET /api/tickets (фильтр),2,273.010,270.790,240.500,44
+GET /api/tickets (фильтр),3,253.415,251.530,221.990,44
+GET /api/tickets (фильтр),4,262.439,260.420,231.230,44
+GET /api/tickets (фильтр),5,246.116,244.140,215.250,44
+GET /api/tickets (фильтр),6,247.197,245.080,216.610,44
+GET /api/tickets (фильтр),7,250.259,247.390,218.960,44
+GET /api/tickets (фильтр),8,256.666,254.400,223.980,44
+GET /api/tickets (фильтр),9,250.712,248.660,219.980,44
+GET /api/tickets (фильтр),10,245.111,243.030,214.740,44
+GET /api/tickets (фильтр),11,242.014,240.100,212.360,44
+GET /api/tickets (фильтр),12,269.778,267.870,237.400,44
+GET /api/tickets (фильтр),13,275.322,273.300,243.390,44
+GET /api/tickets (фильтр),14,298.841,296.820,264.490,44
+GET /api/tickets (фильтр),15,276.321,274.270,243.010,44
+GET /api/tickets (фильтр),16,256.966,255.110,225.010,44
+GET /api/tickets (фильтр),17,250.335,248.340,219.660,44
+GET /api/tickets (фильтр),18,247.542,245.630,217.030,44
+GET /api/tickets (фильтр),19,245.802,243.950,216.110,44
+GET /api/tickets (фильтр),20,263.584,261.410,232.620,44
+GET /api/tickets (фильтр),21,244.525,242.390,214.530,44
+GET /api/tickets (фильтр),22,250.516,248.500,220.500,44
+GET /api/tickets (фильтр),23,251.088,249.200,220.890,44
+GET /api/tickets (фильтр),24,251.777,249.840,220.790,44
+GET /api/tickets (фильтр),25,247.554,245.480,217.560,44
+GET /api/tickets (фильтр),26,251.349,249.350,220.630,44
+GET /api/tickets (фильтр),27,244.747,242.760,214.480,44
+GET /api/tickets (фильтр),28,272.618,270.580,240.270,44
+GET /api/tickets (фильтр),29,244.628,242.630,214.760,44
+GET /api/tickets (фильтр),30,251.533,249.450,220.300,44
+GET /api/tickets/{id},1,18.156,16.280,11.600,5
+GET /api/tickets/{id},2,18.182,16.210,11.510,5
+GET /api/tickets/{id},3,17.877,15.970,11.380,5
+GET /api/tickets/{id},4,18.018,16.010,11.200,5
+GET /api/tickets/{id},5,17.596,15.620,11.130,5
+GET /api/tickets/{id},6,18.441,16.370,11.570,5
+GET /api/tickets/{id},7,18.238,16.290,11.660,5
+GET /api/tickets/{id},8,18.176,16.290,11.650,5
+GET /api/tickets/{id},9,18.348,16.430,11.630,5
+GET /api/tickets/{id},10,18.463,16.550,11.890,5
+GET /api/tickets/{id},11,18.229,16.290,11.700,5
+GET /api/tickets/{id},12,20.035,17.490,12.170,5
+GET /api/tickets/{id},13,19.236,17.030,11.890,5
+GET /api/tickets/{id},14,18.322,16.390,11.740,5
+GET /api/tickets/{id},15,17.817,15.930,11.400,5
+GET /api/tickets/{id},16,18.369,16.460,11.810,5
+GET /api/tickets/{id},17,19.515,17.430,12.100,5
+GET /api/tickets/{id},18,18.469,16.420,11.460,5
+GET /api/tickets/{id},19,17.986,16.050,11.370,5
+GET /api/tickets/{id},20,18.464,16.430,11.640,5
+GET /api/tickets/{id},21,18.259,16.350,11.520,5
+GET /api/tickets/{id},22,18.321,16.380,11.870,5
+GET /api/tickets/{id},23,18.238,16.320,11.640,5
+GET /api/tickets/{id},24,18.215,16.270,11.590,5
+GET /api/tickets/{id},25,19.502,17.510,12.560,5
+GET /api/tickets/{id},26,18.135,16.150,11.530,5
+GET /api/tickets/{id},27,18.149,16.070,11.380,5
+GET /api/tickets/{id},28,18.210,16.190,11.610,5
+GET /api/tickets/{id},29,18.461,16.430,11.710,5
+GET /api/tickets/{id},30,18.108,15.970,11.360,5
+GET /api/summary,1,4591.567,4589.100,245.720,5
+GET /api/summary,2,4370.957,4368.660,237.930,5
+GET /api/summary,3,4895.593,4893.220,237.270,5
+GET /api/summary,4,4408.532,4406.320,239.390,5
+GET /api/summary,5,4716.493,4714.340,228.050,5
+GET /api/summary,6,4360.877,4358.800,240.190,5
+GET /api/summary,7,4901.102,4898.920,223.290,5
+GET /api/summary,8,4453.325,4451.430,242.050,5
+GET /api/summary,9,4634.199,4632.200,241.230,5
+GET /api/summary,10,4345.961,4343.890,215.470,5
+GET /api/summary,11,4645.261,4643.130,219.880,5
+GET /api/summary,12,4656.125,4653.860,243.800,5
+GET /api/summary,13,4747.950,4745.780,221.340,5
+GET /api/summary,14,4809.924,4807.810,238.270,5
+GET /api/summary,15,4422.292,4420.280,251.130,5
+GET /api/summary,16,4566.232,4564.020,242.150,5
+GET /api/summary,17,5115.860,5113.530,355.730,5
+GET /api/summary,18,4990.593,4987.960,238.660,5
+GET /api/summary,19,5155.719,5152.770,248.430,5
+GET /api/summary,20,5240.726,5237.500,260.120,5
+GET /api/summary,21,5033.952,5031.390,242.120,5
+GET /api/summary,22,5093.600,5091.320,243.640,5
+GET /api/summary,23,4484.684,4481.990,238.510,5
+GET /api/summary,24,5248.845,5246.440,232.460,5
+GET /api/summary,25,4809.296,4806.000,266.960,5
+GET /api/summary,26,5092.142,5088.990,254.720,5
+GET /api/summary,27,4568.133,4565.440,223.120,5
+GET /api/summary,28,4827.358,4823.870,260.640,5
+GET /api/summary,29,5014.112,5011.540,247.570,5
+GET /api/summary,30,4748.634,4745.900,248.520,5
+POST /api/tickets,1,23.622,20.790,13.610,5
+POST /api/tickets,2,21.040,18.840,11.900,5
+POST /api/tickets,3,21.970,19.990,12.820,5
+POST /api/tickets,4,21.497,19.370,12.550,5
+POST /api/tickets,5,21.104,18.980,12.120,5
+POST /api/tickets,6,24.190,21.680,12.980,5
+POST /api/tickets,7,22.734,20.550,13.080,5
+POST /api/tickets,8,21.835,19.750,12.360,5
+POST /api/tickets,9,21.721,19.580,12.460,5
+POST /api/tickets,10,21.602,19.490,12.490,5
+POST /api/tickets,11,25.191,23.140,15.800,5
+POST /api/tickets,12,21.412,19.310,12.380,5
+POST /api/tickets,13,21.224,19.160,12.040,5
+POST /api/tickets,14,21.256,19.330,12.360,5
+POST /api/tickets,15,20.812,18.730,11.830,5
+POST /api/tickets,16,21.235,19.060,11.930,5
+POST /api/tickets,17,24.182,21.940,13.520,5
+POST /api/tickets,18,21.515,19.460,12.380,5
+POST /api/tickets,19,22.811,20.780,13.080,5
+POST /api/tickets,20,23.155,20.900,12.810,5
+POST /api/tickets,21,23.063,20.980,12.690,5
+POST /api/tickets,22,21.240,19.100,12.310,5
+POST /api/tickets,23,22.120,20.170,12.700,5
+POST /api/tickets,24,21.847,19.600,12.710,5
+POST /api/tickets,25,22.978,20.880,12.040,5
+POST /api/tickets,26,21.568,19.450,12.840,5
+POST /api/tickets,27,25.989,23.960,13.150,5
+POST /api/tickets,28,21.336,19.100,12.160,5
+POST /api/tickets,29,21.086,19.030,12.240,5
+POST /api/tickets,30,22.628,20.570,13.110,5
+PATCH /api/tickets/{id}/status,1,12.359,9.240,2.900,3
+PATCH /api/tickets/{id}/status,2,9.210,6.910,1.520,3
+PATCH /api/tickets/{id}/status,3,8.768,6.460,1.310,3
+PATCH /api/tickets/{id}/status,4,10.644,8.090,1.770,3
+PATCH /api/tickets/{id}/status,5,11.797,9.140,2.140,3
+PATCH /api/tickets/{id}/status,6,11.195,8.670,2.100,3
+PATCH /api/tickets/{id}/status,7,10.946,8.520,1.960,3
+PATCH /api/tickets/{id}/status,8,11.088,8.920,1.660,3
+PATCH /api/tickets/{id}/status,9,11.840,9.460,1.930,3
+PATCH /api/tickets/{id}/status,10,10.618,8.030,1.650,3
+PATCH /api/tickets/{id}/status,11,13.660,10.440,2.510,3
+PATCH /api/tickets/{id}/status,12,10.310,7.780,1.760,3
+PATCH /api/tickets/{id}/status,13,8.853,6.740,1.480,3
+PATCH /api/tickets/{id}/status,14,8.124,6.110,1.180,3
+PATCH /api/tickets/{id}/status,15,8.213,6.250,1.240,3
+PATCH /api/tickets/{id}/status,16,8.733,6.700,1.290,3
+PATCH /api/tickets/{id}/status,17,8.830,6.730,1.510,3
+PATCH /api/tickets/{id}/status,18,8.894,6.710,1.470,3
+PATCH /api/tickets/{id}/status,19,9.181,6.830,1.470,3
+PATCH /api/tickets/{id}/status,20,9.330,7.200,1.460,3
+PATCH /api/tickets/{id}/status,21,9.604,7.150,1.400,3
+PATCH /api/tickets/{id}/status,22,10.835,8.300,2.030,3
+PATCH /api/tickets/{id}/status,23,14.773,12.600,1.840,3
+PATCH /api/tickets/{id}/status,24,10.249,7.860,1.470,3
+PATCH /api/tickets/{id}/status,25,8.971,6.860,1.350,3
+PATCH /api/tickets/{id}/status,26,8.277,6.240,1.270,3
+PATCH /api/tickets/{id}/status,27,9.429,7.330,1.570,3
+PATCH /api/tickets/{id}/status,28,8.705,6.730,1.340,3
+PATCH /api/tickets/{id}/status,29,9.844,7.690,1.940,3
+PATCH /api/tickets/{id}/status,30,9.198,6.940,1.480,3
+POST /api/tickets/{id}/comments,1,7.828,6.000,1.390,3
+POST /api/tickets/{id}/comments,2,8.309,6.400,1.290,3
+POST /api/tickets/{id}/comments,3,10.056,7.720,1.440,3
+POST /api/tickets/{id}/comments,4,8.946,6.800,1.500,3
+POST /api/tickets/{id}/comments,5,7.736,5.720,1.120,3
+POST /api/tickets/{id}/comments,6,8.358,6.350,1.300,3
+POST /api/tickets/{id}/comments,7,7.874,5.710,1.120,3
+POST /api/tickets/{id}/comments,8,9.081,6.990,1.480,3
+POST /api/tickets/{id}/comments,9,8.563,6.580,1.450,3
+POST /api/tickets/{id}/comments,10,8.581,6.730,1.590,3
+POST /api/tickets/{id}/comments,11,8.154,6.260,1.250,3
+POST /api/tickets/{id}/comments,12,9.797,7.700,1.550,3
+POST /api/tickets/{id}/comments,13,9.290,7.200,1.840,3
+POST /api/tickets/{id}/comments,14,8.829,6.720,1.340,3
+POST /api/tickets/{id}/comments,15,9.312,7.350,1.280,3
+POST /api/tickets/{id}/comments,16,8.082,6.010,1.100,3
+POST /api/tickets/{id}/comments,17,8.863,6.850,1.410,3
+POST /api/tickets/{id}/comments,18,10.926,8.810,2.760,3
+POST /api/tickets/{id}/comments,19,9.425,7.240,1.570,3
+POST /api/tickets/{id}/comments,20,8.478,6.350,1.220,3
+POST /api/tickets/{id}/comments,21,8.239,6.300,1.220,3
+POST /api/tickets/{id}/comments,22,8.817,6.600,1.330,3
+POST /api/tickets/{id}/comments,23,11.593,9.320,1.750,3
+POST /api/tickets/{id}/comments,24,10.540,7.870,1.800,3
+POST /api/tickets/{id}/comments,25,11.311,6.510,1.280,3
+POST /api/tickets/{id}/comments,26,8.130,6.180,1.380,3
+POST /api/tickets/{id}/comments,27,7.830,5.850,1.220,3
+POST /api/tickets/{id}/comments,28,9.442,7.380,1.450,3
+POST /api/tickets/{id}/comments,29,8.424,6.290,1.240,3
+POST /api/tickets/{id}/comments,30,7.903,5.880,1.110,3
+POST /api/login,1,30.749,28.270,0.630,1
+POST /api/login,2,36.432,27.780,0.910,1
+POST /api/login,3,31.558,29.230,0.720,1
+POST /api/login,4,28.923,26.490,0.950,1
+POST /api/login,5,30.302,28.020,0.840,1
+POST /api/login,6,35.265,31.990,1.130,1
+POST /api/login,7,31.979,29.570,1.050,1
+POST /api/login,8,29.531,26.610,0.890,1
+POST /api/login,9,39.572,37.120,0.920,1
+POST /api/login,10,30.512,27.810,1.040,1
+POST /api/login,11,29.290,26.860,0.860,1
+POST /api/login,12,29.461,26.930,0.850,1
+POST /api/login,13,27.343,24.970,0.820,1
+POST /api/login,14,28.113,25.770,0.790,1
+POST /api/login,15,28.520,25.920,0.720,1
+POST /api/login,16,28.821,26.400,0.820,1
+POST /api/login,17,29.815,27.460,0.850,1
+POST /api/login,18,31.563,29.050,0.820,1
+POST /api/login,19,31.978,29.760,0.730,1
+POST /api/login,20,28.493,26.060,0.630,1
+POST /api/login,21,30.167,27.800,0.830,1
+POST /api/login,22,27.966,25.310,0.740,1
+POST /api/login,23,28.056,25.620,0.700,1
+POST /api/login,24,27.691,25.150,0.840,1
+POST /api/login,25,29.474,27.050,0.900,1
+POST /api/login,26,28.817,26.250,0.710,1
+POST /api/login,27,28.132,25.780,0.840,1
+POST /api/login,28,33.329,30.610,0.960,1
+POST /api/login,29,28.965,26.630,0.870,1
+POST /api/login,30,28.321,25.750,0.770,1
+POST /api/logout,1,2.007,0.440,0.000,0
+POST /api/logout,2,3.403,0.600,0.000,0
+POST /api/logout,3,4.085,1.630,0.000,0
+POST /api/logout,4,2.215,0.500,0.000,0
+POST /api/logout,5,2.121,0.570,0.000,0
+POST /api/logout,6,1.930,0.510,0.000,0
+POST /api/logout,7,2.295,0.550,0.000,0
+POST /api/logout,8,2.332,0.540,0.000,0
+POST /api/logout,9,2.190,0.510,0.000,0
+POST /api/logout,10,1.980,0.430,0.000,0
+POST /api/logout,11,1.981,0.480,0.000,0
+POST /api/logout,12,4.010,1.300,0.000,0
+POST /api/logout,13,7.806,2.530,0.000,0
+POST /api/logout,14,3.486,1.280,0.000,0
+POST /api/logout,15,2.191,0.610,0.000,0
+POST /api/logout,16,2.616,0.680,0.000,0
+POST /api/logout,17,2.545,0.630,0.000,0
+POST /api/logout,18,2.069,0.490,0.000,0
+POST /api/logout,19,2.219,0.430,0.000,0
+POST /api/logout,20,2.292,0.550,0.000,0
+POST /api/logout,21,2.175,0.530,0.000,0
+POST /api/logout,22,2.596,0.590,0.000,0
+POST /api/logout,23,2.148,0.480,0.000,0
+POST /api/logout,24,4.026,1.010,0.000,0
+POST /api/logout,25,2.504,0.580,0.000,0
+POST /api/logout,26,2.769,0.620,0.000,0
+POST /api/logout,27,2.005,0.440,0.000,0
+POST /api/logout,28,3.146,0.510,0.000,0
+POST /api/logout,29,2.762,0.820,0.000,0
+POST /api/logout,30,2.422,0.650,0.000,0

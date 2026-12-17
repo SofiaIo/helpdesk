@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Заявки{% endblock %}
+{% block content %}
+<h1>Заявки</h1>
+<form class="filters" method="get" action="/tickets">
+  <label>Статус<br>
+    <select name="status">
+      <option value="">все</option>
+      {% for code, label in status_labels.items() %}
+      <option value="{{ code }}" {% if status == code %}selected{% endif %}>{{ label }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <label>Категория<br>
+    <select name="category_id">
+      <option value="">все</option>
+      {% for c in categories %}
+      <option value="{{ c.id }}" {% if category_id == c.id %}selected{% endif %}>{{ c.name }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <button type="submit">Показать</button>
+</form>
+<p>Найдено заявок: {{ data.total }}</p>
+<table>
+  <tr><th>№</th><th>Тема</th><th>Категория</th><th>Статус</th><th>Автор</th><th>Создана</th><th>Комментариев</th></tr>
+  {% for t in data["items"] %}
+  <tr>
+    <td>{{ t.id }}</td>
+    <td><a href="/tickets/{{ t.id }}">{{ t.title }}</a></td>
+    <td>{{ t.category.name }}</td>
+    <td>{{ status_labels[t.status] }}</td>
+    <td>{{ t.author.full_name }}</td>
+    <td>{{ t.created_at[:16].replace("T", " ") }}</td>
+    <td>{{ t.comments_count }}</td>
+  </tr>
+  {% endfor %}
+</table>
+<div class="pager">
+  {% if data.page > 1 %}<a href="?page={{ data.page - 1 }}&status={{ status }}&category_id={{ category_id }}">&larr; назад</a>{% endif %}
+  <span>Страница {{ data.page }} из {{ pages }}</span>
+  {% if data.page < pages %}<a href="?page={{ data.page + 1 }}&status={{ status }}&category_id={{ category_id }}">вперёд &rarr;</a>{% endif %}
+</div>
+{% endblock %}

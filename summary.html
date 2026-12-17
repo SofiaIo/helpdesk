@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Сводка{% endblock %}
+{% block content %}
+<h1>Сводка по заявкам</h1>
+<table>
+  <tr><th>Категория</th><th>Норматив, мин</th><th>Открытых</th><th>Всего</th><th>С нарушением норматива</th><th>Доля нарушений</th></tr>
+  {% for r in data.categories %}
+  <tr>
+    <td>{{ r.name }}</td>
+    <td>{{ r.reaction_norm_minutes }}</td>
+    <td>{{ r.open }}</td>
+    <td>{{ r.total }}</td>
+    <td>{{ r.violated }}</td>
+    <td>{{ "%.1f"|format(r.violated_share * 100) }} %</td>
+  </tr>
+  {% endfor %}
+  <tr>
+    <th>Итого</th><th></th><th>{{ data.total_open }}</th><th>{{ data.total }}</th><th></th>
+    <th>{{ "%.1f"|format(data.violated_share * 100) }} %</th>
+  </tr>
+</table>
+{% endblock %}

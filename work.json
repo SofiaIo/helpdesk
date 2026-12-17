@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "label": "work",
+    "finished_at": "2026-12-17T21:05:04",
+    "base_url": "http://localhost:8000",
+    "account": "demo",
+    "warmup": 5,
+    "repeats": 30,
+    "ticket_id": 150,
+    "python": "3.12.16",
+    "rows_added": {
+      "tickets": 35,
+      "comments": 35
+    }
+  },
+  "rows": [
+    {
+      "operation": "GET /api/me",
+      "p50": 4.84,
+      "p95": 5.99,
+      "max": 8.29,
+      "mean": 5.1,
+      "server_p50": 2.96,
+      "db_p50": 0.62,
+      "queries": 1.0
+    },
+    {
+      "operation": "GET /api/categories",
+      "p50": 6.43,
+      "p95": 8.21,
+      "max": 8.76,
+      "mean": 6.49,
+      "server_p50": 4.34,
+      "db_p50": 1.1,
+      "queries": 2.0
+    },
+    {
+      "operation": "GET /api/tickets (стр. 1)",
+      "p50": 256.01,
+      "p95": 271.61,
+      "max": 289.48,
+      "mean": 258.46,
+      "server_p50": 254.03,
+      "db_p50": 221.8,
+      "queries": 52.0
+    },
+    {
+      "operation": "GET /api/tickets (фильтр)",
+      "p50": 251.22,
+      "p95": 275.87,
+      "max": 298.84,
+      "mean": 255.8,
+      "server_p50": 249.27,
+      "db_p50": 220.56,
+      "queries": 44.0
+    },
+    {
+      "operation": "GET /api/tickets/{id}",
+      "p50": 18.24,
+      "p95": 19.51,
+      "max": 20.03,
+      "mean": 18.38,
+      "server_p50": 16.3,
+      "db_p50": 11.62,
+      "queries": 5.0
+    },
+    {
+      "operation": "GET /api/summary",
+      "p50": 4748.29,
+      "p95": 5202.47,
+      "max": 5248.84,
+      "mean": 4765.0,
+      "server_p50": 4745.84,
+      "db_p50": 241.64,
+      "queries": 5.0
+    },
+    {
+      "operation": "POST /api/tickets",
+      "p50": 21.78,
+      "p95": 24.74,
+      "max": 25.99,
+      "mean": 22.27,
+      "server_p50": 19.59,
+      "db_p50": 12.52,
+      "queries": 5.0
+    },
+    {
+      "operation": "PATCH /api/tickets/{id}/status",
+      "p50": 9.52,
+      "p95": 13.07,
+      "max": 14.77,
+      "mean": 10.08,
+      "server_p50": 7.27,
+      "db_p50": 1.52,
+      "queries": 3.0
+    },
+    {
+      "operation": "POST /api/tickets/{id}/comments",
+      "p50": 8.7,
+      "p95": 11.14,
+      "max": 11.59,
+      "mean": 8.96,
+      "server_p50": 6.59,
+      "db_p50": 1.36,
+      "queries": 3.0
+    },
+    {
+      "operation": "POST /api/login",
+      "p50": 29.47,
+      "p95": 35.91,
+      "max": 39.57,
+      "mean": 30.3,
+      "server_p50": 26.89,
+      "db_p50": 0.84,
+      "queries": 1.0
+    },
+    {
+      "operation": "POST /api/logout",
+      "p50": 2.31,
+      "p95": 4.06,
+      "max": 7.81,
+      "mean": 2.74,
+      "server_p50": 0.56,
+      "db_p50": 0.0,
+      "queries": 0.0
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>{% block title %}Заявки{% endblock %}</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 0; color: #222; }
+header { background: #2f4f6f; color: #fff; padding: 10px 20px; display: flex; gap: 20px; align-items: center; }
+header a { color: #fff; text-decoration: none; }
+header .user { margin-left: auto; }
+header form { display: inline; }
+main { padding: 20px; max-width: 1100px; }
+table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+th, td { border: 1px solid #ccc; padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; }
+.filters { display: flex; gap: 10px; align-items: end; margin-bottom: 10px; }
+.pager { display: flex; gap: 10px; align-items: center; }
+.comment { border: 1px solid #ddd; padding: 8px; margin: 8px 0; }
+.comment.staff { background: #eef5ee; }
+.meta { color: #666; font-size: 0.9em; }
+.error { color: #b00; }
+.violated { color: #b00; font-weight: bold; }
+textarea { width: 100%; max-width: 600px; }
+</style>
+</head>
+<body>
+{% if user %}
+<header>
+  <a href="/tickets">Заявки</a>
+  <a href="/tickets/new">Новая заявка</a>
+  <a href="/summary">Сводка</a>
+  <span class="user">{{ user.full_name }}{% if user.is_staff %} (сотрудник){% endif %}
+    <form method="post" action="/logout"><button type="submit">Выйти</button></form>
+  </span>
+</header>
+{% endif %}
+<main>
+{% block content %}{% endblock %}
+</main>
+</body>
+</html>
